@@ -1,0 +1,51 @@
+{
+  "id": "uk-default",
+  "name": "United Kingdom Default",
+  "region": "uk",
+  "version": "v1.2.0-beta.1",
+  "language": "en",
+  "lines": [
+    {
+      "id": "uk-default-line",
+      "name": "Default Line",
+      "color": "#ff3333",
+      "direction": "Central",
+      "stations": [
+        "Tech Park",
+        "Riverside",
+        "Northgate",
+        "Westminster",
+        "Central"
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "next-stop",
+      "text": "Next Stop: {station}",
+      "type": "next_stop"
+    },
+    {
+      "id": "bound-for",
+      "text": "This train is bound for {destination}",
+      "type": "direction"
+    },
+    {
+      "id": "mind-gap",
+      "text": "Mind the gap",
+      "type": "notice"
+    },
+    {
+      "id": "doors",
+      "text": "Please stand clear of the doors",
+      "type": "door_notice"
+    }
+  ],
+  "display": {
+    "stationSeparator": " · ",
+    "scrollSpeed": 40,
+    "fontScale": 100,
+    "threshold": 0.5,
+    "defaultColor": "#ff3333"
+  }
+}
