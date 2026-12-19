@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "language": "en",
+    "languageName": "English",
+    "region": "uk",
+    "version": "v1.2.0-beta.1"
+  },
+  "app": {
+    "title": "LED Matrix Simulator",
+    "subtitle": "Open-source LED dot-matrix sign simulator",
+    "version": "v1.2.0-beta"
+  },
+  "settings": {
+    "title": "Settings",
+    "basic": "Basic settings",
+    "about": "About",
+    "contact": "Contact",
+    "close": "Close",
+    "reset": "Reset all settings",
+    "resetConfirm": "Reset all settings to their defaults?",
+    "resetSecondConfirm": "This resets region and display preferences. Continue?"
+  },
+  "region": {
+    "title": "Region",
+    "select": "Region",
+    "chinaMainland": "China (Mainland)",
+    "chinaHmt": "China (Hong Kong, Macao, Taiwan)",
+    "uk": "United Kingdom",
+    "usa": "United States",
+    "downloadTitle": "Region Pack",
+    "preparing": "Preparing mirror...",
+    "downloading": "Downloading...",
+    "installing": "Verifying and extracting...",
+    "completed": "Completed",
+    "failed": "Download failed",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "notInstalled": "This region pack is not installed. Download it now?",
+    "switchFailed": "Failed to switch region."
+  },
+  "panel": {
+    "title": "Panel Size",
+    "standard": "1280 × 160 Standard",
+    "ultraWide": "384 × 16 Ultra-wide (HZK16)",
+    "hangzhou": "128 × 16 Hangzhou Metro (HZK16)",
+    "guangzhou": "192 × 16 Guangzhou Metro (HZK16)"
+  },
+  "text": {
+    "title": "Font & Text",
+    "inputLabel": "Text",
+    "placeholder": "Enter text...",
+    "importFont": "Import custom font (.ttf / .otf / .woff)",
+    "fontLoaded": "Loaded",
+    "mode": "Mode",
+    "scrolling": "Scrolling",
+    "static": "Static center",
+    "scrollSpeed": "Scroll speed",
+    "scale": "Scale",
+    "threshold": "Threshold"
+  },
+  "color": {
+    "title": "LED Color",
+    "custom": "Custom",
+    "presets": "Presets"
+  },
+  "export": {
+    "title": "Controls & Export",
+    "replay": "Replay",
+    "saveImage": "Save Image",
+    "recordVideo": "Record Video",
+    "imageSaved": "Image saved as {format}"
+  },
+  "metro": {
+    "title": "Metro",
+    "nextStop": "Next Stop",
+    "boundFor": "This train is bound for",
+    "mindTheGap": "Mind the gap",
+    "standClearDoors": "Please stand clear of the doors",
+    "doorsOpen": "Doors on this side",
+    "express": "Express service"
+  },
+  "status": {
+    "total": "Total:",
+    "pixels": "pixels",
+    "scrolling": "◀ Scrolling",
+    "paused": "Paused"
+  },
+  "contact": {
+    "title": "Contact / Feedback",
+    "description": "Bug reports, preset requests and metro line suggestions are all welcome.",
+    "zohoMail": "Zoho Mail",
+    "outlook": "Outlook",
+    "qqGroup": "QQ Feedback Group"
+  },
+  "about": {
+    "project": "About this project",
+    "description": "Open-source LED dot-matrix sign simulator.",
+    "github": "View the project on GitHub"
+  }
+}
