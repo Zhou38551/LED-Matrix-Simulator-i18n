@@ -1,0 +1,41 @@
+{
+  "id": "china-mainland",
+  "name": "中国大陆",
+  "nativeName": "中国大陆",
+  "version": "v1.2.0-beta.1",
+  "language": "zh-CN",
+  "minAppVersion": "v1.2.0-beta",
+  "publishedAt": "2026-12-19T00:00:00+08:00",
+  "builtin": false,
+  "defaultRegion": false,
+  "timezone": "Asia/Shanghai",
+  "dateFormat": "YYYY/MM/DD",
+  "timeFormat": "24h",
+  "textDirection": "ltr",
+  "defaultTemplate": "下一站：科技公园",
+  "display": {
+    "defaultColor": "#ff3333",
+    "defaultMode": "scroll",
+    "defaultScrollSpeed": 40,
+    "defaultFontScale": 100,
+    "defaultThreshold": 0.5
+  },
+  "metro": {
+    "defaultFile": "metro/china-mainland-default.json",
+    "availableFiles": [
+      "metro/china-mainland-default.json"
+    ]
+  },
+  "i18n": {
+    "defaultFile": "i18n/zh-CN.json",
+    "availableLanguages": [
+      "zh-CN"
+    ]
+  },
+  "metadata": {
+    "author": "Zhou38551",
+    "license": "MIT",
+    "source": "LED-Matrix-Simulator-i18n",
+    "description": "中国大陆地区默认资源包。"
+  }
+}
