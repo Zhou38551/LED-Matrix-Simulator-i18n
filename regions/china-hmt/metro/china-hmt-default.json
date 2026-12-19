@@ -1,0 +1,56 @@
+{
+  "id": "china-hmt-default",
+  "name": "中國港澳台預設線路",
+  "region": "china-hmt",
+  "version": "v1.2.0-beta.1",
+  "language": "zh-TW",
+  "lines": [
+    {
+      "id": "china-hmt-default-line",
+      "name": "預設線路",
+      "color": "#ff3333",
+      "direction": "中央站方向",
+      "stations": [
+        "科技公園",
+        "濱江路",
+        "北門",
+        "人民廣場",
+        "中央站"
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "next-stop",
+      "text": "下一站：{station}",
+      "type": "next_stop"
+    },
+    {
+      "id": "bound-for",
+      "text": "本班車開往{destination}",
+      "type": "direction"
+    },
+    {
+      "id": "mind-gap",
+      "text": "請注意月台間隙",
+      "type": "notice"
+    },
+    {
+      "id": "doors",
+      "text": "請勿倚靠車門",
+      "type": "door_notice"
+    },
+    {
+      "id": "express",
+      "text": "本班車為快速車",
+      "type": "express"
+    }
+  ],
+  "display": {
+    "stationSeparator": "、",
+    "scrollSpeed": 40,
+    "fontScale": 100,
+    "threshold": 0.5,
+    "defaultColor": "#ff3333"
+  }
+}
