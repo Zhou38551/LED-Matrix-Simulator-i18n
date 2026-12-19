@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "language": "zh-TW",
+    "languageName": "繁體中文",
+    "region": "china-hmt",
+    "version": "v1.2.0-beta.1"
+  },
+  "app": {
+    "title": "LED 點陣模擬器",
+    "subtitle": "開源 LED 點陣顯示模擬器",
+    "version": "v1.2.0-beta"
+  },
+  "settings": {
+    "title": "設定",
+    "basic": "基本設定",
+    "about": "關於",
+    "contact": "聯絡我們",
+    "close": "關閉",
+    "reset": "恢復預設設定",
+    "resetConfirm": "確定要恢復所有設定嗎？",
+    "resetSecondConfirm": "這會重設地區與顯示偏好，是否繼續？"
+  },
+  "region": {
+    "title": "地區",
+    "select": "選擇地區",
+    "chinaMainland": "中國大陸",
+    "chinaHmt": "中國港澳台",
+    "uk": "英國",
+    "usa": "美國",
+    "downloadTitle": "地區資源包",
+    "preparing": "正在準備下載來源……",
+    "downloading": "正在下載……",
+    "installing": "正在驗證並解壓縮……",
+    "completed": "下載完成",
+    "failed": "下載失敗",
+    "cancel": "取消",
+    "retry": "重試",
+    "notInstalled": "此地區資源包尚未安裝，是否立即下載？",
+    "switchFailed": "切換地區失敗。"
+  },
+  "panel": {
+    "title": "面板尺寸",
+    "standard": "1280 × 160 標準",
+    "ultraWide": "384 × 16 超寬螢幕（HZK16）",
+    "hangzhou": "128 × 16 杭州地鐵（HZK16）",
+    "guangzhou": "192 × 16 廣州地鐵（HZK16）"
+  },
+  "text": {
+    "title": "字體與文字",
+    "inputLabel": "顯示文字",
+    "placeholder": "請輸入文字……",
+    "importFont": "匯入自訂字體（.ttf / .otf / .woff）",
+    "fontLoaded": "已載入",
+    "mode": "顯示模式",
+    "scrolling": "捲動",
+    "static": "置中靜態",
+    "scrollSpeed": "捲動速度",
+    "scale": "縮放",
+    "threshold": "閾值"
+  },
+  "color": {
+    "title": "LED 顏色",
+    "custom": "自訂",
+    "presets": "預設顏色"
+  },
+  "export": {
+    "title": "控制與匯出",
+    "replay": "重新播放",
+    "saveImage": "儲存圖片",
+    "recordVideo": "錄製影片",
+    "imageSaved": "圖片已儲存為 {format}"
+  },
+  "metro": {
+    "title": "捷運",
+    "nextStop": "下一站",
+    "boundFor": "本班車開往",
+    "mindTheGap": "請注意月台間隙",
+    "standClearDoors": "請勿倚靠車門",
+    "doorsOpen": "車門開啟方向",
+    "express": "快速車"
+  },
+  "status": {
+    "total": "總計：",
+    "pixels": "像素",
+    "scrolling": "◀ 捲動中",
+    "paused": "已暫停"
+  },
+  "contact": {
+    "title": "聯絡與回饋",
+    "description": "歡迎提交錯誤回報、預設線路與顯示需求。",
+    "zohoMail": "Zoho 郵件",
+    "outlook": "Outlook 郵件",
+    "qqGroup": "QQ 回饋群"
+  },
+  "about": {
+    "project": "關於本專案",
+    "description": "開源 LED 點陣顯示模擬器。",
+    "github": "在 GitHub 查看專案"
+  }
+}
