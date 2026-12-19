@@ -1,0 +1,41 @@
+{
+  "id": "china-hmt",
+  "name": "中國港澳台",
+  "nativeName": "中國港澳台",
+  "version": "v1.2.0-beta.1",
+  "language": "zh-TW",
+  "minAppVersion": "v1.2.0-beta",
+  "publishedAt": "2026-12-19T00:00:00+08:00",
+  "builtin": false,
+  "defaultRegion": false,
+  "timezone": "Asia/Hong_Kong",
+  "dateFormat": "YYYY/MM/DD",
+  "timeFormat": "24h",
+  "textDirection": "ltr",
+  "defaultTemplate": "下一站：科技公園",
+  "display": {
+    "defaultColor": "#ff3333",
+    "defaultMode": "scroll",
+    "defaultScrollSpeed": 40,
+    "defaultFontScale": 100,
+    "defaultThreshold": 0.5
+  },
+  "metro": {
+    "defaultFile": "metro/china-hmt-default.json",
+    "availableFiles": [
+      "metro/china-hmt-default.json"
+    ]
+  },
+  "i18n": {
+    "defaultFile": "i18n/zh-TW.json",
+    "availableLanguages": [
+      "zh-TW"
+    ]
+  },
+  "metadata": {
+    "author": "Zhou38551",
+    "license": "MIT",
+    "source": "LED-Matrix-Simulator-i18n",
+    "description": "中國港澳台地區預設資源包。"
+  }
+}
