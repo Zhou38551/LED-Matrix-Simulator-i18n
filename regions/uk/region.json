@@ -1,0 +1,41 @@
+{
+  "id": "uk",
+  "name": "United Kingdom",
+  "nativeName": "United Kingdom",
+  "version": "v1.2.0-beta.1",
+  "language": "en",
+  "minAppVersion": "v1.2.0-beta",
+  "publishedAt": "2026-12-19T00:00:00+08:00",
+  "builtin": true,
+  "defaultRegion": true,
+  "timezone": "Europe/London",
+  "dateFormat": "DD/MM/YYYY",
+  "timeFormat": "24h",
+  "textDirection": "ltr",
+  "defaultTemplate": "Next Stop: Tech Park",
+  "display": {
+    "defaultColor": "#ff3333",
+    "defaultMode": "scroll",
+    "defaultScrollSpeed": 40,
+    "defaultFontScale": 100,
+    "defaultThreshold": 0.5
+  },
+  "metro": {
+    "defaultFile": "metro/uk-default.json",
+    "availableFiles": [
+      "metro/uk-default.json"
+    ]
+  },
+  "i18n": {
+    "defaultFile": "i18n/en.json",
+    "availableLanguages": [
+      "en"
+    ]
+  },
+  "metadata": {
+    "author": "Zhou38551",
+    "license": "MIT",
+    "source": "LED-Matrix-Simulator-i18n",
+    "description": "United Kingdom default region pack for LED Matrix Simulator."
+  }
+}
