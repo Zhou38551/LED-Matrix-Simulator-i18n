@@ -1,0 +1,41 @@
+{
+  "id": "usa",
+  "name": "United States",
+  "nativeName": "United States",
+  "version": "v1.2.0-beta.1",
+  "language": "en",
+  "minAppVersion": "v1.2.0-beta",
+  "publishedAt": "2026-12-19T00:00:00+08:00",
+  "builtin": false,
+  "defaultRegion": false,
+  "timezone": "America/New_York",
+  "dateFormat": "MM/DD/YYYY",
+  "timeFormat": "12h",
+  "textDirection": "ltr",
+  "defaultTemplate": "Next Stop: Tech Park",
+  "display": {
+    "defaultColor": "#ff3333",
+    "defaultMode": "scroll",
+    "defaultScrollSpeed": 40,
+    "defaultFontScale": 100,
+    "defaultThreshold": 0.5
+  },
+  "metro": {
+    "defaultFile": "metro/usa-default.json",
+    "availableFiles": [
+      "metro/usa-default.json"
+    ]
+  },
+  "i18n": {
+    "defaultFile": "i18n/en.json",
+    "availableLanguages": [
+      "en"
+    ]
+  },
+  "metadata": {
+    "author": "Zhou38551",
+    "license": "MIT",
+    "source": "LED-Matrix-Simulator-i18n",
+    "description": "United States default region pack."
+  }
+}
