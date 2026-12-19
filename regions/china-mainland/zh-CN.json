@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "language": "zh-CN",
+    "languageName": "简体中文",
+    "region": "china-mainland",
+    "version": "v1.2.0-beta.1"
+  },
+  "app": {
+    "title": "LED 点阵模拟器",
+    "subtitle": "开源 LED 点阵屏显示模拟器",
+    "version": "v1.2.0-beta"
+  },
+  "settings": {
+    "title": "设置",
+    "basic": "基础设置",
+    "about": "关于",
+    "contact": "联系我们",
+    "close": "关闭",
+    "reset": "恢复默认设置",
+    "resetConfirm": "确定恢复全部设置吗？",
+    "resetSecondConfirm": "这会重置地区与显示偏好，是否继续？"
+  },
+  "region": {
+    "title": "地区",
+    "select": "选择地区",
+    "chinaMainland": "中国大陆",
+    "chinaHmt": "中国港澳台",
+    "uk": "英国",
+    "usa": "美国",
+    "downloadTitle": "地区资源包",
+    "preparing": "正在准备下载源……",
+    "downloading": "正在下载……",
+    "installing": "正在校验并解压……",
+    "completed": "下载完成",
+    "failed": "下载失败",
+    "cancel": "取消",
+    "retry": "重试",
+    "notInstalled": "该地区资源包尚未安装，是否立即下载？",
+    "switchFailed": "切换地区失败。"
+  },
+  "panel": {
+    "title": "面板尺寸",
+    "standard": "1280 × 160 标准",
+    "ultraWide": "384 × 16 超宽屏（HZK16）",
+    "hangzhou": "128 × 16 杭州地铁（HZK16）",
+    "guangzhou": "192 × 16 广州地铁（HZK16）"
+  },
+  "text": {
+    "title": "字体与文字",
+    "inputLabel": "显示文字",
+    "placeholder": "请输入文字……",
+    "importFont": "导入自定义字体（.ttf / .otf / .woff）",
+    "fontLoaded": "已加载",
+    "mode": "显示模式",
+    "scrolling": "滚动",
+    "static": "居中静止",
+    "scrollSpeed": "滚动速度",
+    "scale": "缩放",
+    "threshold": "阈值"
+  },
+  "color": {
+    "title": "LED 颜色",
+    "custom": "自定义",
+    "presets": "预设颜色"
+  },
+  "export": {
+    "title": "控制与导出",
+    "replay": "重新播放",
+    "saveImage": "保存图片",
+    "recordVideo": "录制视频",
+    "imageSaved": "图片已保存为 {format}"
+  },
+  "metro": {
+    "title": "地铁",
+    "nextStop": "下一站",
+    "boundFor": "本次列车开往",
+    "mindTheGap": "请注意站台间隙",
+    "standClearDoors": "请不要倚靠车门",
+    "doorsOpen": "车门开启方向",
+    "express": "大站快车"
+  },
+  "status": {
+    "total": "总计：",
+    "pixels": "像素",
+    "scrolling": "◀ 滚动中",
+    "paused": "已暂停"
+  },
+  "contact": {
+    "title": "联系与反馈",
+    "description": "欢迎提交 Bug、预设线路和地铁显示需求。",
+    "zohoMail": "Zoho 邮箱",
+    "outlook": "Outlook 邮箱",
+    "qqGroup": "QQ 反馈群"
+  },
+  "about": {
+    "project": "关于本项目",
+    "description": "开源 LED 点阵屏显示模拟器。",
+    "github": "在 GitHub 查看项目"
+  }
+}
