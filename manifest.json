@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "version": "v1.2.0-beta.1",
+  "minAppVersion": "v1.2.0-beta",
+  "publishedAt": "2026-12-19T00:00:00+08:00",
+  "regions": {
+    "china-mainland": {
+      "version": "v1.2.0-beta.1",
+      "language": "zh-CN",
+      "name": "中国大陆",
+      "minAppVersion": "v1.2.0-beta",
+      "size": 0,
+      "sha256": "",
+      "mirrors": {
+        "github": "https://github.com/Zhou38551/LED-Matrix-Simulator-i18n/releases/download/v1.2.0-beta.1/china-mainland.zip",
+        "codeberg": "https://codeberg.org/zhou38551/LED-Matrix-Simulator-i18n/releases/download/v1.2.0-beta.1/china-mainland.zip",
+        "gitee": "https://gitee.com/jr93-1/led-matrix-simulator-i18n/releases/download/v1.2.0-beta.1/china-mainland.zip"
+      }
+    },
+    "china-hmt": {
+      "version": "v1.2.0-beta.1",
+      "language": "zh-TW",
+      "name": "中国港澳台",
+      "minAppVersion": "v1.2.0-beta",
+      "size": 0,
+      "sha256": "",
+      "mirrors": {
+        "github": "https://github.com/Zhou38551/LED-Matrix-Simulator-i18n/releases/download/v1.2.0-beta.1/china-hmt.zip",
+        "codeberg": "https://codeberg.org/zhou38551/LED-Matrix-Simulator-i18n/releases/download/v1.2.0-beta.1/china-hmt.zip",
+        "gitee": "https://gitee.com/jr93-1/led-matrix-simulator-i18n/releases/download/v1.2.0-beta.1/china-hmt.zip"
+      }
+    },
+    "uk": {
+      "version": "v1.2.0-beta.1",
+      "language": "en",
+      "name": "United Kingdom",
+      "minAppVersion": "v1.2.0-beta",
+      "size": 0,
+      "sha256": "",
+      "mirrors": {
+        "github": "https://github.com/Zhou38551/LED-Matrix-Simulator-i18n/releases/download/v1.2.0-beta.1/uk.zip",
+        "codeberg": "https://codeberg.org/zhou38551/LED-Matrix-Simulator-i18n/releases/download/v1.2.0-beta.1/uk.zip",
+        "gitee": "https://gitee.com/jr93-1/led-matrix-simulator-i18n/releases/download/v1.2.0-beta.1/uk.zip"
+      }
+    },
+    "usa": {
+      "version": "v1.2.0-beta.1",
+      "language": "en",
+      "name": "United States",
+      "minAppVersion": "v1.2.0-beta",
+      "size": 0,
+      "sha256": "",
+      "mirrors": {
+        "github": "https://github.com/Zhou38551/LED-Matrix-Simulator-i18n/releases/download/v1.2.0-beta.1/usa.zip",
+        "codeberg": "https://codeberg.org/zhou38551/LED-Matrix-Simulator-i18n/releases/download/v1.2.0-beta.1/usa.zip",
+        "gitee": "https://gitee.com/jr93-1/led-matrix-simulator-i18n/releases/download/v1.2.0-beta.1/usa.zip"
+      }
+    }
+  }
+}
