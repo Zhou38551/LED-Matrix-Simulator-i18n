@@ -1,0 +1,56 @@
+{
+  "id": "china-mainland-default",
+  "name": "中国大陆默认线路",
+  "region": "china-mainland",
+  "version": "v1.2.0-beta.1",
+  "language": "zh-CN",
+  "lines": [
+    {
+      "id": "china-mainland-default-line",
+      "name": "默认线路",
+      "color": "#ff3333",
+      "direction": "中央站方向",
+      "stations": [
+        "科技公园",
+        "滨江路",
+        "北门",
+        "人民广场",
+        "中央站"
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "next-stop",
+      "text": "下一站：{station}",
+      "type": "next_stop"
+    },
+    {
+      "id": "bound-for",
+      "text": "本次列车开往{destination}",
+      "type": "direction"
+    },
+    {
+      "id": "mind-gap",
+      "text": "请注意站台间隙",
+      "type": "notice"
+    },
+    {
+      "id": "doors",
+      "text": "请不要倚靠车门",
+      "type": "door_notice"
+    },
+    {
+      "id": "express",
+      "text": "本次列车为大站快车",
+      "type": "express"
+    }
+  ],
+  "display": {
+    "stationSeparator": "、",
+    "scrollSpeed": 40,
+    "fontScale": 100,
+    "threshold": 0.5,
+    "defaultColor": "#ff3333"
+  }
+}
